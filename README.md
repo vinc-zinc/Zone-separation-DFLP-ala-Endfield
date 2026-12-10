@@ -4,7 +4,7 @@
 [![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-red.svg)](https://streamlit.io)
 [![License](https://img.shields.io/badge/License-Academic-green.svg)](#license)
 
-> **MSc in Artificial Intelligence — Thesis Project**  
+> **MSc in Artificial Intelligence —  Project**  
 > Asia Pacific University of Technology & Innovation (APU)  
 > Vincentius Aditya • Supervised by Assoc. Prof. Dr. Vazeerudeen Hameed • 2026
 
