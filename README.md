@@ -14,7 +14,7 @@
 
 This repository contains the source code, experiment notebooks, and Streamlit dashboard for a thesis on **disruption recovery in dynamic facility layout problems (DFLP)** using a novel **Zonal Penalty Framework (ZPF)**.
 
-The system optimises factory floor layouts on a 70×70 discrete grid (modelled after [Factorio](https://factorio.com)), then simulates localised disruptions (e.g. equipment failures, explosions) and evaluates how well different metaheuristic recovery strategies restore production.
+The system optimises factory floor layouts on a 70×70 discrete grid (modelled after Endfield Factory heuristics, credits to the dev team), then simulates localised disruptions (e.g. equipment failures, explosions) and evaluates how well different metaheuristic recovery strategies restore production.
 
 ### Key Contributions
 
